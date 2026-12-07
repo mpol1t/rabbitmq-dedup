@@ -1,4 +1,4 @@
-FROM rabbitmq:4.2.9-management-alpine@sha256:8639420fa83139a4dda18e210aa524ed69e918924a5f4ad183150b5a59a95c57
+FROM rabbitmq:4.2.9-management-alpine@sha256:3c183621981f7b5535650833a7bb7abf79fcce7dec753bf31ff7d1d221fce2c2
 
 # Copy the plugins into the RabbitMQ plugins directory
 COPY plugins/checksums.txt /tmp/plugin-checksums.txt
